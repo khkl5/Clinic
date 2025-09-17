@@ -1,4 +1,4 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def index(request):
-    return HttpResponse("مرحبًا بك في تطبيق Core")
+    return render(request, "home.html")   # أو صفحة ثانية لو تبغي
